@@ -1,0 +1,8 @@
+####
+# GET ALL PRODUCTS
+GET http://localhost:4000/api/products
+
+
+####
+# GET SINGLE PRODUCT
+GET http://localhost:4000/api/products/1
